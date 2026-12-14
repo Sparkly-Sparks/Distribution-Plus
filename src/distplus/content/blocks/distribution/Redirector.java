@@ -8,11 +8,11 @@ import mindustry.type.*;
 import mindustry.world.*;
 import mindustry.world.meta.*;
 
-public class OverflowGate extends Block{
+public class Redirector extends Block{
     public float speed = 1f;
     public boolean invert = false;
 
-    public OverflowGate(String name){
+    public Redirector(String name){
         super(name);
         hasItems = true;
         underBullets = true;
@@ -32,7 +32,7 @@ public class OverflowGate extends Block{
         return true;
     }
 
-    public class OverflowGateBuild extends Building{
+    public class RedirectorBuild extends Building{
 
         @Override
         public boolean acceptItem(Building source, Item item){
