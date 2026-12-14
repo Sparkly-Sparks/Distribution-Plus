@@ -1,4 +1,4 @@
-package distplus.content.blocks.distribution;
+package distplus.content.blocks;
 
 public class DistBlocks{
     public static void load(){
