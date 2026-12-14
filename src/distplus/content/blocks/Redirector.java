@@ -7,6 +7,7 @@ import mindustry.gen.*;
 import mindustry.type.*;
 import mindustry.world.*;
 import mindustry.world.meta.*;
+import distplus.content;
 import distplus.content.blocks;
 
 public class Redirector extends Block{
