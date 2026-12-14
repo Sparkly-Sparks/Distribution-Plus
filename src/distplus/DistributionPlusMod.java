@@ -28,7 +28,6 @@ public class DistributionPlusMod extends Mod{
 
     @Override
     public void loadContent(){
-        Log.info("Distribution Plus");
         DistBlocks.load();
     }
 
