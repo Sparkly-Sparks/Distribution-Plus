@@ -3,6 +3,6 @@ import distplus.content.blocks.Redirector;
 
 public class DistBlocks{
     public static void load(){
-        Redirector.load();
+        Redirector.load;
     }
 }
