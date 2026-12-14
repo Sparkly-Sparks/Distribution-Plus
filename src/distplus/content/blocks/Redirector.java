@@ -1,4 +1,4 @@
-package distplus.content.blocks;
+package distplus;
 
 import arc.math.*;
 import arc.util.*;
