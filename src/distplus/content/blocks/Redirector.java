@@ -1,4 +1,4 @@
-package distplus;
+package distplus.content.blocks;
 
 import arc.math.*;
 import arc.util.*;
@@ -7,8 +7,6 @@ import mindustry.gen.*;
 import mindustry.type.*;
 import mindustry.world.*;
 import mindustry.world.meta.*;
-import distplus.content;
-import distplus.content.blocks;
 
 public class Redirector extends Block{
     public float speed = 1f;
