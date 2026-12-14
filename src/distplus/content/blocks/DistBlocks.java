@@ -1,6 +1,6 @@
 package distplus.content.blocks.distribution;
 
-public class DistributionPlusMod{
+public class DistBlocks{
     public static void load(){
         Redirector.load();       
     }
