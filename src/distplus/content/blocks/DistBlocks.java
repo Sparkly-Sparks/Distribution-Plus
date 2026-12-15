@@ -1,9 +1,9 @@
 package distplus.content.blocks;
 
 public class DistBlocks{
-    public static Redirector redirector;
+    public static Redirector oredirector;
     public static void load(){
-        redirector = new Redirector("redirector");
-        DistBlocks.load();
+        oredirector = new Redirector("oredirector");
+        oredirector.load();
     }
 }
