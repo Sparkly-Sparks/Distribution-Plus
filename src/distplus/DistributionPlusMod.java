@@ -1,11 +1,13 @@
 package distplus;
 
-import arc.*;
-import arc.util.*;
-import mindustry.game.EventType.*;
-import mindustry.mod.*;
-import mindustry.ui.dialogs.*;
-import distplus.content.blocks.DistBlocks;
+import arc.Core;
+import arc.Events;
+import arc.util.Log;
+import arc.util.Time;
+import distplus.content.blocks.Blocks;
+import mindustry.game.EventType.ClientLoadEvent;
+import mindustry.mod.Mod;
+import mindustry.ui.dialogs.BaseDialog;
 
 public class DistributionPlusMod extends Mod{
 
@@ -16,10 +18,10 @@ public class DistributionPlusMod extends Mod{
         Events.on(ClientLoadEvent.class, e -> {
             //show dialog upon startup
             Time.runTask(10f, () -> {
-                BaseDialog dialog = new BaseDialog("frog");
+                BaseDialog dialog = new BaseDialog("Redirector");
                 dialog.cont.add("behold").row();
                 //mod sprites are prefixed with the mod name (this mod is called 'example-java-mod' in its config)
-                dialog.cont.image(Core.atlas.find("distribution-plus-frog")).pad(20f).row();
+                dialog.cont.image(Core.atlas.find("dist-plus-Redirector")).pad(20f).row();
                 dialog.cont.button("I see", dialog::hide).size(100f, 50f);
                 dialog.show();
             });
@@ -28,7 +30,7 @@ public class DistributionPlusMod extends Mod{
 
     @Override
     public void loadContent(){
-        DistBlocks.load();
+        Blocks.load();
     }
 
 }
