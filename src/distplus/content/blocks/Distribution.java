@@ -11,9 +11,10 @@ public class Distribution{
     public static void load(){
         {
             {
-                redirector = new Redirector("Redirector"){
+                redirector = new Redirector("redirector"){
                     {
                         requirements(Category.distribution, with(Items.copper,2,Items.graphite,2));
+                        
                     }
                 };
             }

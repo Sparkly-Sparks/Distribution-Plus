@@ -49,17 +49,16 @@ public class Redirector extends Block{
         }
 
         public @Nullable Building getTileTarget(Item item, Building src, boolean flip){
-            int from = relativeToEdge(src.tile);
+            int from = relativeTo(src.tile);
             if(from == -1) return null;
-            int offset = invert ? -1 : 1;
+            int offset = invert ? 1 : -1;
+            if(from % 2 == 1) offset *= -1;
             Building to = nearby((from + offset) % 4);
             boolean
                 fromInst = src.block.instantTransfer,
                 canForward = to != null && to.team == team && !(fromInst && to.block.instantTransfer) && to.acceptItem(this, item);
             
-            if(!canForward){
-                return null;
-            }
+            if(!canForward) return null;
             return to;
         }
 
