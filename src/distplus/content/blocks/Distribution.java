@@ -13,8 +13,7 @@ public class Distribution{
             {
                 redirector = new Redirector("Redirector"){
                     {
-                        requirements(Category.distribution, with(Items.copper,500));
-                        researchCost = with(Items.copper,1);
+                        requirements(Category.distribution, with(Items.copper,2,Items.graphite,2));
                     }
                 };
             }
