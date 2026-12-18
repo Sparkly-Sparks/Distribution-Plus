@@ -23,8 +23,7 @@ public class Redirector extends Block{
         unloadable = false;
         canOverdrive = false;
         itemCapacity = 0;
-        drawCached = true;
-        drawDynamic = false;
+        rotatable = true;
     }
 
     @Override
@@ -37,23 +36,20 @@ public class Redirector extends Block{
         @Override
         public boolean acceptItem(Building source, Item item){
             Building to = getTileTarget(item, source, false);
-
             return to != null && to.acceptItem(this, item) && to.team == team;
         }
 
         @Override
         public void handleItem(Building source, Item item){
             Building target = getTileTarget(item, source, true);
-
             if(target != null) target.handleItem(this, item);
         }
 
         public @Nullable Building getTileTarget(Item item, Building src, boolean flip){
-            int from = relativeTo(src.tile);
+            int from = relativeToEdge(src.tile);
             if(from == -1) return null;
             int curve = (from % 2 == 0) ? 1 : -1;
-            if (invert) curve *= -1;
-            Building to = nearby((from + curve) % 4);
+            Building to = nearby((from + 2) % 4);
             boolean
                 fromInst = src.block.instantTransfer,
                 canForward = to != null && to.team == team && !(fromInst && to.block.instantTransfer) && to.acceptItem(this, item);

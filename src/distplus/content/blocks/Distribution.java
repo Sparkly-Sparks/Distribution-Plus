@@ -14,7 +14,7 @@ public class Distribution{
                 redirector = new Redirector("redirector"){
                     {
                         requirements(Category.distribution, with(Items.copper,2,Items.graphite,2));
-                        
+                        unlocked = true;
                     }
                 };
             }

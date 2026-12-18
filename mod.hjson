@@ -3,6 +3,8 @@ name: "dist-plus"
 author: "Sparklz"
 main: "distplus.DistributionPlusMod"
 description: "Adds some new distribution blocks to mindustry."
+subtitle: "Overpowered? Mayhaps."
 version: 1.0.0
 minGameVersion: 160.8
 java: true
+hidden: false
